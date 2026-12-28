@@ -1,0 +1,17 @@
+{
+  "channel_name": "FOOTBALL INSIDE FR",
+  "language": "fr",
+  "platform": "YouTube",
+  "content_format": "Shorts",
+  "content_types": [
+    "football_news",
+    "football_stories",
+    "football_facts",
+    "football_analysis"
+  ],
+  "voice": "professional_ai_french",
+  "video_format": "9:16",
+  "automation": true,
+  "publishing_requires_approval": true,
+  "timezone": "Africa/Algiers"
+}
