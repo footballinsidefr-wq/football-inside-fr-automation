@@ -1,0 +1,23 @@
+{
+  "workflow_name": "FOOTBALL INSIDE FR Production",
+  "steps": [
+    "collect_football_news",
+    "verify_information",
+    "select_best_topic",
+    "write_french_script",
+    "generate_ai_voice",
+    "create_vertical_video",
+    "add_subtitles",
+    "review_video",
+    "prepare_youtube_shorts"
+  ],
+  "video_settings": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "language": "French"
+  },
+  "publishing": {
+    "automatic": false,
+    "approval_required": true
+  }
+}
