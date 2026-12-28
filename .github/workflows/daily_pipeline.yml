@@ -1,0 +1,33 @@
+name: FOOTBALL INSIDE FR - Daily Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 8 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  football-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download project
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run football automation
+        run: python src/main.py
+
+      - name: Save research results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: football-research-results
+          path: output/
+          if-no-files-found: ignore
