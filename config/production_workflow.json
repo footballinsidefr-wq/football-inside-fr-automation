@@ -1,23 +1,61 @@
+
 {
-  "workflow_name": "FOOTBALL INSIDE FR Production",
+  "workflow_name": "FOOTBALL INSIDE FR Automated Production",
+  "version": "2.0",
+  "daily_production": {
+    "minimum_videos": 5,
+    "target_videos": 10,
+    "maximum_videos": 10,
+    "production_mode": "high_automation",
+    "quality_over_quantity": true
+  },
+  "content_strategy": {
+    "language": "French",
+    "platform": "YouTube",
+    "format": "Shorts",
+    "content_types": {
+      "football_news": 3,
+      "football_stories": 2,
+      "football_facts": 2,
+      "football_analysis": 3
+    }
+  },
   "steps": [
     "collect_football_news",
-    "verify_information",
-    "select_best_topic",
-    "write_french_script",
+    "research_trending_topics",
+    "verify_information_sources",
+    "rank_and_select_topics",
+    "write_original_french_script",
     "generate_ai_voice",
     "create_vertical_video",
     "add_subtitles",
-    "review_video",
-    "prepare_youtube_shorts"
+    "check_copyright",
+    "review_video_quality",
+    "prepare_youtube_shorts",
+    "request_user_approval",
+    "publish_approved_video",
+    "analyze_video_performance"
   ],
   "video_settings": {
     "aspect_ratio": "9:16",
     "resolution": "1080x1920",
-    "language": "French"
+    "language": "French",
+    "subtitles": true,
+    "voice": "professional_ai"
+  },
+  "quality_control": {
+    "fact_checking": true,
+    "copyright_check": true,
+    "audio_check": true,
+    "video_check": true,
+    "duplicate_content_check": true
   },
   "publishing": {
     "automatic": false,
     "approval_required": true
+  },
+  "budget": {
+    "target_monthly_cost_eur": 0,
+    "paid_services_allowed": false
   }
 }
