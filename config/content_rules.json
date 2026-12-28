@@ -1,0 +1,25 @@
+{
+  "language": "French",
+  "categories": [
+    "Football News",
+    "Football Stories",
+    "Football Facts",
+    "Football Analysis"
+  ],
+  "rules": {
+    "verify_information": true,
+    "use_reliable_sources": true,
+    "avoid_fake_news": true,
+    "no_fake_statistics": true,
+    "professional_french": true,
+    "short_and_engaging": true
+  },
+  "video": {
+    "format": "9:16",
+    "platform": "YouTube Shorts"
+  },
+  "approval": {
+    "human_review_required": true,
+    "auto_publish": false
+  }
+}
